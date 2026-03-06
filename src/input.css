@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@theme{
+    --font-montserrat: 'Montserrat', sans-serif;
+    --font-fraunces: 'Fraunces', serif;
+    --color-green500 : hsl(158, 36%, 37%);
+    --color-green700 : hsl(158, 42%, 18%);
+    --color-black : hsl(212, 21%, 14%);
+    --color-grey : #898a9a;
+    --color-cream : hsl(30, 38%, 92%);
+    --color-white : hsl(0, 0%, 100%);
+}

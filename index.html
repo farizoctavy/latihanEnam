@@ -4,8 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>latihanEnam</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    
+<body class="bg-cream">
+    <div class="flex flex-col items-center justify-center h-screen ">
+        <div class="flex flex-col">
+            <div class="flex flex-row bg-white rounded-2xl overflow-hidden">
+                <img class="w-[300px]" src="./src/images/image-product-desktop.jpg" alt="" class="w-80">
+                <div class="flex flex-col p-8 justify-between w-[300px]">
+                    <h2 class="text-sm font-normal tracking-[8px] text-grey">FARFUME</h2>
+                    <h1 class="text-3xl leading-[30px] font-bold w-[200px] font-fraunces">Gabrielle Essence Eau De Parfum</h1>
+                    <p class="text-grey text-sm">A floral, solar and voluptuous interpretation composed by Oliver Polge, parfumer-Creator for the House of CHANEL</p>
+                    <div class="flex flex-row gap-3 items-center">
+                        <h1 class="text-3xl font-bold text-green500">$149.99</h1>
+                        <p class="text-grey text-xs font-montserrat line-through">$169.99</p>
+                    </div>
+                    <button class="flex flex-row bg-green500 p-4 justify-center items-center gap-2 rounded-lg text-white text-sm font-montserrat">
+                        <img src="./src/images/icon-cart.svg" alt="">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
